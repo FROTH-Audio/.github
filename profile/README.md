@@ -15,31 +15,15 @@
 
 ## 🔊 Featured project
 
-<table>
-<tr>
-<td width="55%">
+<div align="center">
 
-### AudioPluginSuite
+[![AudioPluginSuite](https://raw.githubusercontent.com/FROTH-Audio/AudioPluginSuite/main/docs/images/froth-audio-suite.png)](https://github.com/FROTH-Audio/AudioPluginSuite)
+
+### [AudioPluginSuite](https://github.com/FROTH-Audio/AudioPluginSuite)
 
 A collection of creative VST3 and AU plugins for music generation, transformation, and sound design.
 
-**Explore:** [Repository](https://github.com/FROTH-Audio/AudioPluginSuite) · [Topics](https://github.com/FROTH-Audio/AudioPluginSuite/topics)
-
-</td>
-<td width="45%" align="center">
-
-```text
-  ┌─────────────────┐
-  │  ◉  FROTH      │
-  │  ━━◉━━━━  ◉    │
-  │  64%  128%     │
-  │  [  CREATE  ]  │
-  └─────────────────┘
-```
-
-</td>
-</tr>
-</table>
+</div>
 
 ## ✨ What we build
 
